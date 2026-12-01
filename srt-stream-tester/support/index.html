@@ -34,7 +34,9 @@
         <h2>Connect</h2>
         <ul>
           <li>Follow the guided setup, or paste an <code>srt://host:port?…</code> address and the fields fill in.</li>
-          <li>Version 1.0 connects as a <strong>caller</strong>: the other end must be listening. Listener mode is coming in a future update.</li>
+          <li><strong>Caller</strong> dials out: the other end must be listening.</li>
+          <li><strong>Listener (Beta)</strong>, new in 1.2: the app waits on a port and shows the link to give the other side. Press <strong>Start Listening</strong>, then point an encoder, OBS or ffmpeg at it. When the caller leaves, it listens again on the same port.</li>
+          <li>If another app is using the port, it says so: “Could not listen on port N”. Pick another port.</li>
           <li>Pick <strong>Receive</strong> to watch the stream, or <strong>Send</strong> to send your camera and microphone as a test source.</li>
         </ul>
       </section>
