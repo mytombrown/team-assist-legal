@@ -43,6 +43,7 @@
           <tbody>
             <tr><td>Trainer's name, phone, email, sessions, events, venues, prices, schedule</td><td>Our server, under the trainer's code</td><td>Anyone who has the trainer's code</td></tr>
             <tr><td>Bookings: athlete's name, the session, place, time and price, and the parent's name, phone and email</td><td>Our server, under the trainer's code</td><td>The trainer, and the family that booked</td></tr>
+            <tr><td>Athletes a trainer adds by hand (version 1.0.1 and later): the athlete's name, the session, and the parent's name, phone and email if the trainer types them</td><td>Our server, under the trainer's code</td><td>Only that trainer. Families see a spot is taken, with no name</td></tr>
             <tr><td>Event and 1-on-1 requests: athlete's name, parent's name, phone, email, message</td><td>Our server, under the trainer's code</td><td>The trainer the request is sent to</td></tr>
             <tr><td>Trainer's plan: free trial start date, which plan (free trial, monthly or yearly), paid-until date</td><td>Our server, with the trainer's record</td><td>The trainer; the app uses it to open or close booking</td></tr>
             <tr><td>A random ID, which is your account: your records are saved under it. And a push token, so alerts reach the right phone</td><td>Our server</td><td>Only us</td></tr>
@@ -120,7 +121,7 @@
 
       <section>
         <h2>Children</h2>
-        <p>The app is used by trainers and parents. A parent enters the athlete's name to book; that is shared only with the trainer they book. The app does not ask for an athlete's age.</p>
+        <p>The app is used by trainers and parents. A parent enters the athlete's name to book; that is shared only with the trainer they book. A trainer can also type an athlete's name to add them to a session; only that trainer sees it. The app does not ask for an athlete's age. A parent who wants a name a trainer typed removed can ask the trainer, or email us.</p>
       </section>
 
       <section>
@@ -128,7 +129,7 @@
         <ul>
           <li><strong>Cancel a booking</strong> in the app; it is deleted from our server.</li>
           <li><strong>Camera and notifications:</strong> turn them off any time in Settings.</li>
-          <li><strong>Delete your account</strong> in the iPhone app (version 1.0 and later). Trainers: My Code, then Delete my account. Parents: the person button on Home, then Delete my account. It is deleted from our server right away: your details, sessions, bookings, requests, alert history, and the requests and reports you sent us. For a copy we took to our own computers, email us. When a trainer deletes their account, the bookings and requests families made with them are deleted too, and families with a session ahead get an alert.</li>
+          <li><strong>Delete your account</strong> in the iPhone app (version 1.0 and later). Trainers: My Code, then Delete my account. Parents: the person button on Home, then Delete my account. It is deleted from our server right away: your details, sessions, bookings, requests, alert history, and the requests and reports you sent us. For a copy we took to our own computers, email us. When a trainer deletes their account, the bookings and requests families made with them, and the athletes the trainer added, are deleted too, and families with a session ahead get an alert.</li>
           <li><strong>What we keep after that:</strong> only the random ID and trainer code that were closed, with the date, so an old phone cannot bring the account back. Copies in the nightly backups are gone within 14 days.</li>
           <li><strong>A plan is billed by Apple.</strong> Deleting your account does not cancel it. Cancel it in your Apple subscriptions.</li>
           <li><strong>On Android, or an older version,</strong> email us and we will delete it.</li>
